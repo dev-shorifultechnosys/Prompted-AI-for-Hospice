@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prompted is AI for hospice. A calm, operational AI layer that helps hospice teams reduce documentation burden, improve consistency, and support survey readiness.">
+  <meta name="theme-color" content="#0F2A44">
+  <title>Prompted | AI for Hospice</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header fixed-top" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" id="mainNav" aria-label="Main navigation">
+      <div class="container-xl">
+        <a class="navbar-brand d-flex align-items-center" href="#home" aria-label="Prompted home">
+          <img src="assets/prompted-logo.png" width="188" height="42" alt="Prompted logo" class="brand-logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-primary btn-sm rounded-pill px-4" href="#demo">Book a Demo</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero-section" id="home">
+      <div class="hero-media-wrap" aria-hidden="true">
+        <video class="hero-bg-video" autoplay muted loop playsinline poster="assets/hero-poster.webp">
+          <source src="https://thinkprompted.ai/assets/prompted-landing-home-DA_ee5c5.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container-xl position-relative hero-content-wrap">
+        <div class="row min-vh-100 align-items-center pt-5">
+          <div class="col-lg-8 col-xl-7 reveal">
+            <div class="hero-content-box">
+              <div class="eyebrow mb-3">
+                <span class="eyebrow-dot"></span>
+                AI for Hospice
+              </div>
+              <h1>The AI platform built specifically for hospice teams.</h1>
+              <p class="hero-lead mt-4">
+                Prompted helps hospice organizations reduce documentation burden, improve consistency, support compliance, and reclaim time for patient care, without replacing your EMR or disrupting workflows.
+              </p>
+              <p class="hero-support">
+                Built by hospice physician leaders and designed for real hospice workflows.
+              </p>
+
+              <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
+                <a href="#demo" class="btn btn-primary btn-lg rounded-pill px-4">Book a Demo</a>
+                <button class="btn btn-outline-light hero-outline-btn btn-lg rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#videoModal">
+                  <i class="bi bi-play-circle me-2"></i>Watch 2 Minute Overview
+                </button>
+              </div>
+
+              <div class="trust-strip mt-4">
+                <i class="bi bi-shield-check"></i>
+                <span>Trusted by hospice teams looking to scale documentation quality without scaling burnout.</span>
+              </div>
+
+              <div class="hero-mini-grid mt-4">
+                <div class="hero-mini-card">
+                  <strong>CTIs &amp; F2F</strong>
+                  <span>Structured drafts with hospice-native logic.</span>
+                </div>
+                <div class="hero-mini-card">
+                  <strong>Audit readiness</strong>
+                  <span>Better visibility before survey pressure appears.</span>
+                </div>
+                <div class="hero-mini-card">
+                  <strong>Operational oversight</strong>
+                  <span>Consistency across clinicians and locations.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="context-marquee" aria-label="Prompted hospice workflow focus areas">
+      <div class="context-track">
+        <span>CTI generation</span>
+        <span>Face-to-face documentation</span>
+        <span>IDT summaries</span>
+        <span>Template governance</span>
+        <span>Eligibility alignment</span>
+        <span>Audit readiness</span>
+        <span>Operational oversight</span>
+        <span>EMR-friendly workflow</span>
+        <span>Survey readiness</span>
+        <span>Documentation consistency</span>
+        <span>CTI generation</span>
+        <span>Face-to-face documentation</span>
+        <span>IDT summaries</span>
+        <span>Template governance</span>
+        <span>Eligibility alignment</span>
+        <span>Audit readiness</span>
+        <span>Operational oversight</span>
+        <span>EMR-friendly workflow</span>
+        <span>Survey readiness</span>
+        <span>Documentation consistency</span>
+      </div>
+    </section>
+
+    <section class="section-space" id="why">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="founder-card">
+              <div class="founder-portrait">
+                <img src="assets/founder.webp" alt="Prompted founder and hospice physician leader portrait" loading="lazy">
+              </div>
+              <div class="founder-meta">
+                <span>Founder led</span>
+                <strong>Physician-backed hospice expertise</strong>
+              </div>
+              <p class="mb-0">Prompted is built around the real workflows hospice teams use every day, not a generic healthcare AI template.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal delay-1">
+            <div class="section-kicker">Why this exists</div>
+            <h2>Hospice teams do not need another generic AI tool.</h2>
+            <p class="large-copy">
+              Most AI tools were not built for CTIs, recertifications, face-to-face encounters, survey readiness, interdisciplinary documentation, eligibility language, or operational oversight.
+            </p>
+            <p>
+              Prompted was built for hospice operations by physician and operational leaders who understand compliance pressure, staffing strain, and documentation inconsistency.
+            </p>
+            <p>
+              This is not AI trying to replace clinicians. This is AI designed to support hospice teams where operational friction actually exists.
+            </p>
+            <a href="#how-it-works" class="text-link">See how hospice teams are using Prompted <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space section-muted" id="overview">
+      <div class="container-xl">
+        <div class="row justify-content-center text-center reveal">
+          <div class="col-lg-8">
+            <div class="section-kicker">Quick overview</div>
+            <h2>See Prompted in under 2 minutes.</h2>
+            <p class="section-lead">
+              A quick look at how hospice teams use AI to reduce documentation burden and improve operational consistency.
+            </p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-4">
+          <div class="col-lg-10 reveal delay-1">
+            <div class="overview-video-shell">
+              <div class="overview-video-frame">
+                <video controls preload="metadata" poster="assets/hero-poster.webp" class="overview-video">
+                  <source src="https://thinkprompted.ai/assets/prompted-landing-home-DA_ee5c5.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+            <div class="text-center mt-4">
+              <a href="#demo" class="btn btn-primary rounded-pill px-4">Book a Live Demo</a>
+              <p class="small-note mt-3 mb-0">Prefer a live walkthrough? Speak directly with the founder and Hospice Medical Director.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="problems">
+      <div class="container-xl">
+        <div class="row align-items-center g-4 mb-4">
+          <div class="col-lg-6 reveal">
+            <div class="section-kicker">The real problems</div>
+            <h2>If you lead a hospice, this probably sounds familiar.</h2>
+            <p class="section-side-copy mt-3 mb-0">
+              Documentation problems are rarely about effort. They are usually about consistency, structure, and operational visibility.
+            </p>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <div class="section-image-card">
+              <img src="assets/problems-team.webp" alt="Hospice team reviewing documentation together" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3 reveal">
+            <article class="problem-card h-100">
+              <div class="problem-thumb"><img src="assets/problem-documentation.webp" alt="Clinicians documenting differently across care teams" loading="lazy"></div>
+              <div class="problem-body">
+                <div class="card-number">01</div>
+                <h3>Your team documents differently across clinicians.</h3>
+                <p>Even strong teams struggle when there is no structured system guiding documentation.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 reveal delay-1">
+            <article class="problem-card h-100">
+              <div class="problem-thumb"><img src="assets/problem-chart-review.webp" alt="Hospice leadership reviewing patient documentation" loading="lazy"></div>
+              <div class="problem-body">
+                <div class="card-number">02</div>
+                <h3>Leadership is still manually reviewing charts.</h3>
+                <p>Administrators spend hours checking documentation quality instead of focusing on operations.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 reveal delay-2">
+            <article class="problem-card h-100">
+              <div class="problem-thumb"><img src="assets/problem-survey-readiness.webp" alt="Hospice team preparing documentation for survey readiness" loading="lazy"></div>
+              <div class="problem-body">
+                <div class="card-number">03</div>
+                <h3>Survey readiness becomes reactive.</h3>
+                <p>Documentation issues often surface right before review instead of being handled early.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 reveal delay-3">
+            <article class="problem-card h-100">
+              <div class="problem-thumb"><img src="assets/problem-clinician-quality.webp" alt="Hospice clinicians carrying documentation quality" loading="lazy"></div>
+              <div class="problem-body">
+                <div class="card-number">04</div>
+                <h3>Your best clinicians carry the quality.</h3>
+                <p>When they leave, the structure and consistency often leave with them.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space section-blue-tint" id="how-it-works">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <div class="product-dashboard">
+              <div class="dashboard-top">
+                <div>
+                  <span>Prompted</span>
+                  <strong>Operational AI for Hospice</strong>
+                </div>
+                <em>Review-ready documentation</em>
+              </div>
+
+              <div class="dashboard-layout">
+                <div class="dashboard-sidebar" aria-hidden="true">
+                  <span class="active"></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="dashboard-main">
+                  <div class="dash-line w-85"></div>
+                  <div class="dash-line w-60"></div>
+                  <div class="dash-block">
+                    <div class="dash-block-icon"><i class="bi bi-clipboard2-pulse"></i></div>
+                    <div>
+                      <strong>Structured documentation workflow</strong>
+                      <p>CTI draft, face-to-face summary, IDT note, and eligibility language move into a cleaner review flow.</p>
+                      <div class="dashboard-badges">
+                        <span>CTI Draft Ready</span>
+                        <span>F2F Summary</span>
+                        <span>IDT Note Structured</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="quality-list">
+                    <div><span>Eligibility language checked</span><i class="bi bi-check-circle-fill"></i></div>
+                    <div><span>Template governance active</span><i class="bi bi-check-circle-fill"></i></div>
+                    <div><span>Ready for leadership review</span><i class="bi bi-check-circle-fill"></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal delay-1">
+            <div class="section-kicker">What Prompted actually is</div>
+            <h2>Prompted is the operational AI layer for hospice documentation.</h2>
+            <p class="section-lead text-start">
+              Not just note generation. Structured oversight for how documentation is created across your organization.
+            </p>
+            <div class="two-col-list mt-4">
+              <span>CTIs</span>
+              <span>Face-to-face documentation</span>
+              <span>IDT summaries</span>
+              <span>Nurse visit notes</span>
+              <span>Template enforcement</span>
+              <span>Eligibility alignment</span>
+              <span>Workflow standardization</span>
+              <span>Documentation consistency</span>
+            </div>
+            <p class="mt-4 mb-0">
+              Prompted works alongside your existing systems. It does not replace your EMR. It helps standardize how documentation is created inside your workflows.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="features">
+      <div class="container-xl">
+        <div class="row align-items-center g-4 mb-5">
+          <div class="col-lg-6 reveal">
+            <div class="section-kicker">Built for hospice work</div>
+            <h2>Designed around the documentation moments that matter.</h2>
+            <p class="section-lead text-start mb-0">
+              Every feature connects directly to a hospice pain point. Less noise. More structure. Better operational confidence.
+            </p>
+          </div>
+          <div class="col-lg-6 reveal delay-1">
+            <div class="section-image-card tall-card">
+              <img src="assets/features-team.webp" alt="Hospice clinician supporting a patient and family while using a tablet" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <div class="feature-visual"><img src="assets/feature-cti.svg" alt="CTI generation illustration" loading="lazy"></div>
+              <div class="feature-card-body">
+                <div class="feature-icon"><i class="bi bi-file-medical"></i></div>
+                <h3>CTI Generation</h3>
+                <p>Generate structured certification documentation faster with clearer language and review flow.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal delay-1">
+            <article class="feature-card h-100">
+              <div class="feature-visual"><img src="assets/feature-f2f.svg" alt="Face-to-face documentation illustration" loading="lazy"></div>
+              <div class="feature-card-body">
+                <div class="feature-icon"><i class="bi bi-person-lines-fill"></i></div>
+                <h3>Face-to-Face Documentation</h3>
+                <p>Support eligibility alignment with structured narratives that clinicians can review and finalize.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal delay-2">
+            <article class="feature-card h-100">
+              <div class="feature-visual"><img src="assets/feature-idt.svg" alt="IDT documentation illustration" loading="lazy"></div>
+              <div class="feature-card-body">
+                <div class="feature-icon"><i class="bi bi-people"></i></div>
+                <h3>IDT Documentation</h3>
+                <p>Keep interdisciplinary discussions organized, easier to reference, and more consistent across teams.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <div class="feature-visual"><img src="assets/feature-template.svg" alt="Template governance illustration" loading="lazy"></div>
+              <div class="feature-card-body">
+                <div class="feature-icon"><i class="bi bi-layout-text-window"></i></div>
+                <h3>Template Governance</h3>
+                <p>Deploy standardized documentation structures so teams are not building notes from scratch.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal delay-1">
+            <article class="feature-card h-100">
+              <div class="feature-visual"><img src="assets/feature-audit.svg" alt="Audit readiness illustration" loading="lazy"></div>
+              <div class="feature-card-body">
+                <div class="feature-icon"><i class="bi bi-clipboard-check"></i></div>
+                <h3>Audit Readiness</h3>
+                <p>Improve defensibility and reduce last-minute corrections with clearer review patterns.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal delay-2">
+            <article class="feature-card h-100">
+              <div class="feature-visual"><img src="assets/feature-oversight.svg" alt="Operational oversight illustration" loading="lazy"></div>
+              <div class="feature-card-body">
+                <div class="feature-icon"><i class="bi bi-eye"></i></div>
+                <h3>Operational Oversight</h3>
+                <p>Gain visibility into documentation quality without manually reviewing every chart.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space results-section" id="results">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="section-kicker light">What teams notice first</div>
+            <h2>Structure shows up fast when documentation stops living in silos.</h2>
+            <p>
+              Most teams do not realize how much operational time is being lost to documentation inconsistency until they finally have structure around it.
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-md-4 reveal delay-1">
+                <div class="metric-card h-100">
+                  <strong class="counter" data-count="38">0</strong><span>%</span>
+                  <p>Less manual chart review</p>
+                </div>
+              </div>
+              <div class="col-md-4 reveal delay-2">
+                <div class="metric-card h-100">
+                  <strong class="counter" data-count="3">0</strong><span>x</span>
+                  <p>More consistent documentation</p>
+                </div>
+              </div>
+              <div class="col-md-4 reveal delay-3">
+                <div class="metric-card h-100">
+                  <strong class="counter" data-count="2">0</strong><span>h</span>
+                  <p>Time back for patient care</p>
+                </div>
+              </div>
+            </div>
+            <p class="small-note mt-3 text-white-50">Replace sample metrics with verified customer data before publishing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="testimonials">
+      <div class="container-xl">
+        <div class="row align-items-end mb-4 g-4">
+          <div class="col-lg-7 reveal">
+            <div class="section-kicker">Hospice voices</div>
+            <h2>Short, operational, and believable feedback.</h2>
+          </div>
+          <div class="col-lg-5 reveal delay-1">
+            <p class="section-side-copy">Keep testimonials focused on hospice, documentation, operations, and leadership time.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <blockquote class="testimonial-card h-100">
+              <div class="testimonial-top">
+                <img src="assets/avatar-md.svg" alt="" class="testimonial-avatar" loading="lazy">
+                <footer>Hospice Medical Director</footer>
+              </div>
+              <p>“We stopped rewriting CTIs every week.”</p>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal delay-1">
+            <blockquote class="testimonial-card h-100">
+              <div class="testimonial-top">
+                <img src="assets/avatar-ca.svg" alt="" class="testimonial-avatar" loading="lazy">
+                <footer>Clinical Administrator</footer>
+              </div>
+              <p>“Survey prep became dramatically less stressful.”</p>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal delay-2">
+            <blockquote class="testimonial-card h-100">
+              <div class="testimonial-top">
+                <img src="assets/avatar-don.svg" alt="" class="testimonial-avatar" loading="lazy">
+                <footer>Director of Nursing</footer>
+              </div>
+              <p>“Our documentation finally became consistent across clinicians.”</p>
+            </blockquote>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal delay-3">
+            <blockquote class="testimonial-card h-100">
+              <div class="testimonial-top">
+                <img src="assets/avatar-op.svg" alt="" class="testimonial-avatar" loading="lazy">
+                <footer>Hospice Operations Lead</footer>
+              </div>
+              <p>“Leadership got time back immediately.”</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space section-muted" id="pricing">
+      <div class="container-xl">
+        <div class="row justify-content-center text-center reveal">
+          <div class="col-lg-8">
+            <div class="section-kicker">Pricing</div>
+            <h2>Flexible plans for hospice teams.</h2>
+            <p class="section-lead">Start with a small pilot. Scale across your organization when ready.</p>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-2 align-items-stretch">
+          <div class="col-lg-4 reveal">
+            <div class="pricing-card h-100">
+              <div class="pricing-label">Pilot</div>
+              <h3>For focused evaluation</h3>
+              <p>For teams evaluating Prompted with a small group.</p>
+              <ul>
+                <li>Small team onboarding</li>
+                <li>Core hospice workflows</li>
+                <li>Founder walkthrough</li>
+                <li>Review support</li>
+              </ul>
+              <a href="#demo" class="btn btn-outline-primary rounded-pill w-100">Request Pilot</a>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal delay-1">
+            <div class="pricing-card featured h-100">
+              <div class="pricing-label">Team</div>
+              <h3>For standardizing teams</h3>
+              <p>For hospice organizations aligning documentation across clinicians.</p>
+              <ul>
+                <li>Team templates</li>
+                <li>Documentation workflow support</li>
+                <li>Leadership review structure</li>
+                <li>Priority implementation</li>
+              </ul>
+              <a href="#demo" class="btn btn-primary rounded-pill w-100">Book Team Demo</a>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal delay-2">
+            <div class="pricing-card h-100">
+              <div class="pricing-label">Enterprise</div>
+              <h3>For larger operations</h3>
+              <p>For multi-location hospice teams needing governance and support.</p>
+              <ul>
+                <li>Multi-location onboarding</li>
+                <li>Custom template governance</li>
+                <li>Operational reporting support</li>
+                <li>High-touch success planning</li>
+              </ul>
+              <a href="#demo" class="btn btn-outline-primary rounded-pill w-100">Talk to Sales</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta-section">
+      <div class="container-xl">
+        <div class="final-cta-card reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="section-kicker light">Start the conversation</div>
+              <h2>AI for Hospice starts with better conversations.</h2>
+              <p>
+                See how Prompted helps hospice teams reduce documentation burden while improving consistency and operational confidence.
+              </p>
+              <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
+                <a href="#demo" class="btn btn-primary rounded-pill px-4">Book a Demo</a>
+                <button class="btn btn-light rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#videoModal">Watch 2 Minute Overview</button>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="final-cta-media">
+                <img src="assets/final-cta.webp" alt="Warm hospice care conversation" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="demo">
+      <div class="container-xl">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5 reveal">
+            <div class="section-kicker">Request demo access</div>
+            <h2>Tell us where documentation friction shows up.</h2>
+            <p class="section-lead text-start">
+              We work directly with hospice leadership teams to ensure high-touch onboarding and support.
+            </p>
+            <div class="contact-note">
+              <i class="bi bi-chat-heart"></i>
+              <div>
+                <strong>Best fit for hospice leadership.</strong>
+                <p>Clinical directors, administrators, medical directors, compliance leaders, and operations teams.</p>
+              </div>
+            </div>
+            <div class="contact-image-card">
+              <img src="assets/contact-support.webp" alt="Prompted hospice support conversation" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-7 reveal delay-1">
+            <form class="demo-form" id="demoForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" name="name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" name="email" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="organization" class="form-label">Organization</label>
+                  <input type="text" class="form-control" id="organization" name="organization" required>
+                  <div class="invalid-feedback">Please enter your organization.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="role" class="form-label">Role</label>
+                  <input type="text" class="form-control" id="role" name="role" required>
+                  <div class="invalid-feedback">Please enter your role.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="teamSize" class="form-label">Team Size</label>
+                  <select class="form-select" id="teamSize" name="teamSize" required>
+                    <option value="" selected disabled>Select team size</option>
+                    <option>1 to 10</option>
+                    <option>11 to 50</option>
+                    <option>51 to 150</option>
+                    <option>151 to 500</option>
+                    <option>500 plus</option>
+                  </select>
+                  <div class="invalid-feedback">Please select team size.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" required>
+                  <div class="invalid-feedback">Please enter your phone number.</div>
+                </div>
+                <div class="col-12">
+                  <label for="challenge" class="form-label">Biggest documentation challenge</label>
+                  <textarea class="form-control" id="challenge" name="challenge" rows="4" required></textarea>
+                  <div class="invalid-feedback">Please share your biggest challenge.</div>
+                </div>
+                <div class="col-12 d-flex flex-column flex-sm-row gap-3 align-items-sm-center mt-3">
+                  <button class="btn btn-primary btn-lg rounded-pill px-5" type="submit">Request Demo Access</button>
+                  <p class="form-small mb-0">No generic sales flow. A hospice-focused walkthrough only.</p>
+                </div>
+              </div>
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+                Thank you. Your demo request is ready to connect to a backend or CRM.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row align-items-center gy-4">
+        <div class="col-md-6">
+          <img src="assets/prompted-logo.png" width="166" height="38" alt="Prompted logo" class="footer-logo">
+          <p class="mt-3 mb-0">AI for Hospice. Built to support documentation consistency, review structure, and operational confidence.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="#how-it-works">How It Works</a>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#demo">Book Demo</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> Prompted. All rights reserved.</span>
+        <span>Replace legal, privacy, and compliance links before deployment.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content video-modal-content">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="videoModalLabel">See Prompted in under 2 minutes</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="video-placeholder-real">
+            <video controls preload="metadata" poster="assets/hero-poster.webp" class="modal-video">
+              <source src="https://thinkprompted.ai/assets/prompted-landing-home-DA_ee5c5.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="demo-popup" id="demoPopup" aria-live="polite" aria-label="Demo prompt">
+    <button class="popup-close" id="popupClose" aria-label="Close popup"><i class="bi bi-x"></i></button>
+    <span>See how hospice teams are using AI right now.</span>
+    <strong>Book a short walkthrough with Prompted founder and Hospice Medical Director.</strong>
+    <div class="d-flex gap-2 mt-3">
+      <a href="#demo" class="btn btn-primary btn-sm rounded-pill px-3 popup-action">Book My Demo</a>
+      <button class="btn btn-outline-primary btn-sm rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#videoModal">Watch Overview</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
